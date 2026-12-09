@@ -1,0 +1,15 @@
+{
+	"slug": "short-stories",
+	"name": "Short Stories",
+	"version": "1.0.0",
+	"blurb": "Six short prose pieces and story drafts written between 2021 and 2026.",
+	"repo": "wolfwdavid/ck-short-stories",
+	"live": "https://wolfwdavid.github.io/ck-short-stories/",
+	"data": {
+		"kind": "collection",
+		"notes": 6,
+		"images": 0,
+		"documents": 0,
+		"media": 0
+	}
+}
